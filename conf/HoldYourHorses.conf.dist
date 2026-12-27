@@ -1,0 +1,17 @@
+[worldserver]
+
+###################################################################################################
+# HOLD YOUR HORSES
+#
+#    A mount can only be used with the riding skill it takes.
+###################################################################################################
+
+#
+#    HoldYourHorses.Enable
+#        Description: 75 for mounts of 60% speed, 150 for 100%, 225 for flying mounts, 300 for the fast ones.
+#                     The mounts stay in the list; they only refuse to come. `.reload config` applies a change.
+#        Default:     1 - (On)
+#                     0 - (Off)
+#
+
+HoldYourHorses.Enable = 1
