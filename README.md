@@ -1,4 +1,4 @@
-# Hold Your Horses
+# Hold Your Horses for AzerothCore
 
 An AzerothCore module that only lets characters use a mount if they have the riding skill it takes.
 
