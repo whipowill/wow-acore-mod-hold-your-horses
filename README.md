@@ -32,6 +32,10 @@ Copy `conf/HoldYourHorses.conf.dist` to `HoldYourHorses.conf` and edit it.
 - Game masters in GM mode can use every mount.
 - No SQL to import and no client patch.
 
+## License
+
+[GNU Affero General Public License v3.0](LICENSE)
+
 ## External Links
 
 - [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk)
